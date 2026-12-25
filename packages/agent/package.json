@@ -20,8 +20,8 @@
   },
   "dependencies": {
     "@hoistline/protocol": "workspace:*",
-    "@modelcontextprotocol/sdk": "^1.32.2",
-    "ws": "^8.22.0",
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "ws": "^8.23.4",
     "zod": "^4.6.7"
   },
   "devDependencies": {
